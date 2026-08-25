@@ -1,0 +1,38 @@
+{
+  "patientId": "P1002",
+  "name": "Sarah Miller",
+  "age": 42,
+  "gender": "Female",
+  "sourceSystem": "Synthetic EHR - West Campus",
+  "lastUpdated": "2026-08-18",
+  "conditions": [
+    "Asthma"
+  ],
+  "medications": [
+    {
+      "name": "Albuterol",
+      "dosage": "90mcg",
+      "frequency": "As needed"
+    }
+  ],
+  "labHistory": [
+    {
+      "date": "2026-01-12",
+      "glucose": 96,
+      "cholesterol": 184,
+      "hemoglobin": 12.8
+    },
+    {
+      "date": "2026-04-18",
+      "glucose": 94,
+      "cholesterol": 181,
+      "hemoglobin": 12.9
+    },
+    {
+      "date": "2026-08-18",
+      "glucose": 92,
+      "cholesterol": 178,
+      "hemoglobin": 13.0
+    }
+  ]
+}

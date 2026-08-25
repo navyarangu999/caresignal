@@ -1,0 +1,39 @@
+{
+  "patientId": "P1001",
+  "name": "John Doe",
+  "age": 54,
+  "gender": "Male",
+  "sourceSystem": "Synthetic EHR - North Campus",
+  "lastUpdated": "2026-08-20",
+  "conditions": [
+    "Hypertension",
+    "Type 2 Diabetes"
+  ],
+  "medications": [
+    {
+      "name": "Metformin",
+      "dosage": "500mg",
+      "frequency": "Twice daily"
+    }
+  ],
+  "labHistory": [
+    {
+      "date": "2026-01-10",
+      "glucose": 118,
+      "cholesterol": 190,
+      "hemoglobin": 13.9
+    },
+    {
+      "date": "2026-04-15",
+      "glucose": 132,
+      "cholesterol": 202,
+      "hemoglobin": 13.8
+    },
+    {
+      "date": "2026-08-20",
+      "glucose": 145,
+      "cholesterol": 210,
+      "hemoglobin": 13.8
+    }
+  ]
+}

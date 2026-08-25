@@ -1,0 +1,599 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family:
+    Inter,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+
+  background: #f4f6f8;
+  color: #17202d;
+}
+
+button {
+  font: inherit;
+}
+
+.topbar {
+  min-height: 82px;
+  padding: 18px 40px;
+
+  background: #101b2b;
+  color: white;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  font-size: 27px;
+  font-weight: 800;
+}
+
+.brand-subtitle {
+  color: #aab5c4;
+  font-size: 13px;
+  margin-top: 3px;
+}
+
+.status-pill {
+  background: #163a2c;
+  color: #b7f0cf;
+
+  padding: 9px 14px;
+  border-radius: 999px;
+
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.status-dot {
+  display: inline-block;
+
+  width: 8px;
+  height: 8px;
+
+  background: #45d483;
+  border-radius: 50%;
+
+  margin-right: 7px;
+}
+
+.page {
+  max-width: 1450px;
+  margin: auto;
+  padding: 34px;
+}
+
+.hero h1 {
+  font-size: 40px;
+  margin: 7px 0;
+}
+
+.hero > p:last-child {
+  color: #6b7686;
+}
+
+.eyebrow {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  color: #7f8997;
+
+  margin: 0;
+}
+
+.metric-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 14px;
+  margin: 27px 0;
+}
+
+.metric {
+  background: white;
+  border: 1px solid #e2e6eb;
+  border-radius: 14px;
+
+  padding: 20px;
+}
+
+.metric span {
+  color: #727d8e;
+  font-size: 13px;
+}
+
+.metric strong {
+  display: block;
+
+  font-size: 34px;
+
+  margin-top: 7px;
+}
+
+.metric.high {
+  border-top: 4px solid #b42318;
+}
+
+.metric.moderate {
+  border-top: 4px solid #d98a13;
+}
+
+.brief {
+  background: #172538;
+  color: white;
+
+  padding: 26px;
+
+  border-radius: 16px;
+  margin-bottom: 23px;
+}
+
+.brief h2 {
+  margin: 6px 0;
+}
+
+.brief > p:last-child {
+  color: #c3ccd7;
+}
+
+.workspace {
+  display: grid;
+  grid-template-columns: 280px minmax(0, 1fr);
+
+  gap: 20px;
+}
+
+.patient-list {
+  background: white;
+
+  border: 1px solid #e3e7ec;
+  border-radius: 14px;
+
+  padding: 17px;
+
+  height: fit-content;
+}
+
+.patient-list > .eyebrow {
+  margin: 5px 7px 13px;
+}
+
+.patient-row {
+  width: 100%;
+
+  border: 0;
+  background: transparent;
+
+  cursor: pointer;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  text-align: left;
+
+  padding: 13px;
+
+  border-radius: 10px;
+  margin-bottom: 5px;
+}
+
+.patient-row:hover,
+.patient-row.selected {
+  background: #edf2f8;
+}
+
+.patient-row strong,
+.patient-row span {
+  display: block;
+}
+
+.patient-row span {
+  color: #7b8593;
+
+  font-size: 12px;
+  margin-top: 3px;
+}
+
+.mini-score {
+  min-width: 39px;
+  height: 39px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  font-weight: 800;
+  font-size: 12px;
+}
+
+.mini-score.high {
+  background: #fdeaea;
+  color: #ae281f;
+}
+
+.mini-score.moderate {
+  background: #fff1d5;
+  color: #98610b;
+}
+
+.mini-score.low {
+  background: #e6f6ed;
+  color: #177648;
+}
+
+.patient-content {
+  min-width: 0;
+}
+
+.card {
+  background: white;
+
+  border: 1px solid #e3e7ec;
+  border-radius: 15px;
+
+  padding: 22px;
+
+  margin-bottom: 17px;
+}
+
+.patient-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.patient-header h2 {
+  font-size: 31px;
+
+  margin: 7px 0;
+}
+
+.muted {
+  color: #697586;
+}
+
+.source {
+  color: #8a94a2;
+  font-size: 12px;
+}
+
+.score-circle {
+  width: 112px;
+  height: 112px;
+
+  border-radius: 50%;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.score-circle strong {
+  font-size: 31px;
+}
+
+.score-circle span {
+  font-size: 12px;
+}
+
+.score-circle small {
+  font-size: 10px;
+  font-weight: 800;
+
+  margin-top: 3px;
+}
+
+.score-circle.high {
+  background: #fde8e8;
+  color: #b42318;
+}
+
+.score-circle.moderate {
+  background: #fff1d3;
+  color: #955d00;
+}
+
+.score-circle.low {
+  background: #e5f6ec;
+  color: #137445;
+}
+
+.two-column {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+
+  gap: 17px;
+}
+
+.trend-footer {
+  display: flex;
+  justify-content: space-between;
+
+  color: #667284;
+
+  border-top: 1px solid #edf0f3;
+
+  padding-top: 12px;
+}
+
+.trend-footer strong {
+  color: #27364b;
+}
+
+.reason-list {
+  margin-top: 13px;
+}
+
+.reason {
+  display: flex;
+  gap: 9px;
+
+  padding: 11px 0;
+
+  border-bottom: 1px solid #edf0f3;
+}
+
+.reason span {
+  font-weight: 900;
+}
+
+.clinical-summary {
+  color: #566375;
+  line-height: 1.75;
+}
+
+.tags {
+  display: flex;
+  gap: 8px;
+
+  flex-wrap: wrap;
+
+  margin-top: 14px;
+}
+
+.tag {
+  background: #edf2f8;
+  color: #34455e;
+
+  border-radius: 999px;
+
+  padding: 7px 11px;
+
+  font-size: 13px;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.section-heading h3 {
+  margin: 5px 0;
+}
+
+.fda-source {
+  font-size: 11px;
+
+  background: #edf3fa;
+
+  padding: 7px 10px;
+  border-radius: 999px;
+
+  color: #506176;
+}
+
+.medication-row {
+  margin-top: 15px;
+
+  padding: 16px;
+
+  border: 1px solid #e5e9ee;
+  border-radius: 11px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.medication-row strong,
+.medication-row span {
+  display: block;
+}
+
+.medication-row span {
+  color: #737e8d;
+
+  margin-top: 4px;
+  font-size: 13px;
+}
+
+.fda-button {
+  background: #1c3049;
+  color: white;
+
+  border: none;
+  border-radius: 8px;
+
+  padding: 10px 13px;
+
+  cursor: pointer;
+}
+
+.fda-button:hover {
+  background: #263e5d;
+}
+
+.fda-panel {
+  margin-top: 17px;
+
+  background: #f8fafc;
+
+  border: 1px solid #dee5ed;
+  border-radius: 12px;
+
+  padding: 20px;
+}
+
+.fda-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.fda-header h3 {
+  margin: 5px 0;
+}
+
+.live-badge {
+  background: #ddf4e6;
+  color: #147643;
+
+  padding: 7px 10px;
+  border-radius: 999px;
+
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.fda-meta {
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, 1fr);
+
+  gap: 10px;
+
+  margin: 17px 0;
+}
+
+.fda-meta > div {
+  background: white;
+
+  border: 1px solid #e5e9ee;
+  border-radius: 9px;
+
+  padding: 12px;
+}
+
+.fda-meta span,
+.fda-meta strong {
+  display: block;
+}
+
+.fda-meta span {
+  color: #85909e;
+
+  font-size: 11px;
+}
+
+.fda-meta strong {
+  margin-top: 5px;
+
+  font-size: 13px;
+}
+
+.fda-section {
+  margin-top: 17px;
+}
+
+.fda-section h4 {
+  margin-bottom: 7px;
+}
+
+.fda-section p {
+  color: #5b6878;
+  line-height: 1.6;
+  font-size: 13px;
+}
+
+.provenance {
+  margin-top: 18px;
+
+  border-top: 1px solid #e1e6eb;
+
+  padding-top: 11px;
+
+  font-size: 11px;
+  color: #84909f;
+}
+
+.provenance-row {
+  display: grid;
+
+  grid-template-columns:
+    1.3fr 1fr 1fr;
+
+  gap: 12px;
+
+  padding: 13px 0;
+
+  border-bottom: 1px solid #edf0f3;
+}
+
+.provenance-row span,
+.provenance-row small {
+  color: #707c8c;
+}
+
+.disclaimer {
+  font-size: 11px;
+
+  color: #8b95a2;
+
+  line-height: 1.5;
+
+  margin: 10px 3px 35px;
+}
+
+.center-screen {
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  font-family: system-ui;
+}
+
+@media (max-width: 950px) {
+
+  .metric-grid {
+    grid-template-columns:
+      repeat(2, 1fr);
+  }
+
+  .workspace {
+    grid-template-columns: 1fr;
+  }
+
+  .two-column {
+    grid-template-columns: 1fr;
+  }
+
+  .fda-meta {
+    grid-template-columns:
+      repeat(2, 1fr);
+  }
+
+  .patient-header {
+    flex-direction: column;
+    align-items: flex-start;
+
+    gap: 15px;
+  }
+}

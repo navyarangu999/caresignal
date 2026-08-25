@@ -1,0 +1,39 @@
+{
+  "patientId": "P1003",
+  "name": "Michael Brown",
+  "age": 61,
+  "gender": "Male",
+  "sourceSystem": "Synthetic EHR - Central Campus",
+  "lastUpdated": "2026-08-19",
+  "conditions": [
+    "Hypertension",
+    "High Cholesterol"
+  ],
+  "medications": [
+    {
+      "name": "Atorvastatin",
+      "dosage": "20mg",
+      "frequency": "Once daily"
+    }
+  ],
+  "labHistory": [
+    {
+      "date": "2026-01-08",
+      "glucose": 103,
+      "cholesterol": 218,
+      "hemoglobin": 14.3
+    },
+    {
+      "date": "2026-04-10",
+      "glucose": 108,
+      "cholesterol": 226,
+      "hemoglobin": 14.2
+    },
+    {
+      "date": "2026-08-19",
+      "glucose": 110,
+      "cholesterol": 235,
+      "hemoglobin": 14.1
+    }
+  ]
+}
