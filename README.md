@@ -1,3 +1,22 @@
+# CareSignal
+
+### Patient Risk Intelligence from Clinical Data
+
+CareSignal is a full-stack healthcare intelligence prototype that transforms longitudinal synthetic patient records into explainable prioritization signals, clinical trends, executive insights, and live FDA medication intelligence.
+
+## 🚀 Live Demo
+
+**Live Application:**  
+https://caresignal-web-five.vercel.app
+
+**API:**  
+https://caresignal-api.onrender.com
+
+**API Documentation:**  
+https://caresignal-api.onrender.com/docs
+
+> CareSignal is an educational prototype using synthetic patient data.  
+> Priority scores are demonstration-only and are not validated clinical risk scores. 
 
 # CareSignal
 
